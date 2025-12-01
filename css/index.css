@@ -1,0 +1,149 @@
+#banner img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  animation: slideLeft 1s ease-out;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#destacadoe,
+#ofertas {
+  width: 98%;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #1c1327;
+  animation: slideLeft 1s ease-out;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#destacadoe h2,
+#ofertas h2 {
+  font-size: 26px;
+  font-weight: bold;
+  color: red;
+  margin-bottom: 5px;
+}
+
+#destacadoe p,
+#ofertas p {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+
+.producto {
+  display: inline-block;
+  width: 240px;
+  background: #292626;
+  padding: 0;
+  border-radius: 12px;
+  margin: 12px;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+.producto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 9px 35px rgba(49, 231, 207, 0.35);
+}
+
+.producto img {
+  width: 100%;
+  height: 260px;
+}
+
+.producto h3 {
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 8px 5px;
+  height: 55px;
+}
+
+.producto p {
+  text-align: center;
+  margin: 5px 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.producto p del {
+  font-size: 14px;
+  color: red;
+
+}
+
+
+.producto button {
+  background: #ff0000;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  width: 90%;
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+  animation: pulsar 1s infinite alternate;
+}
+
+#destacadoe .texto button,
+#ofertas .texto button {
+  background: red;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  animation: pulsar 1s infinite alternate;
+}
+
+@keyframes pulsar {
+  form {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.1);
+  }
+}
+
+.desc-tag {
+  position: absolute;
+  background: #ff0000;
+  color: #fff;
+  padding: 6px 8px;
+  font-size: 14px;
+  font-weight: bold;
+  border-bottom-right-radius: 8px;
+  cursor: pointer;
+}
